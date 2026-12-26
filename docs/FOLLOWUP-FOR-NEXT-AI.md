@@ -5,7 +5,7 @@ decompilation/port. It complements `docs/HANDOFF.md` (long, factual, per-address
 replace it. Read this first, then the sections of `HANDOFF.md` it points to.
 
 Last pushed commit when this was written: `ce6682e` on `main`
-(`origin` = `https://github.com/luizluan/Pool-Up-Decompilation.git`).
+(`origin` = `https://github.com/luizluan/pool-up.git`).
 Do not commit or push unless the user explicitly asks (AGENTS.md).
 
 The user speaks Portuguese. Talk to them in Portuguese. Write code, comments, docs and commit
